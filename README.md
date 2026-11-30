@@ -12,6 +12,7 @@
 | [0059-spiral-matrix-ii](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0064-minimum-path-sum) |
+| [0078-subsets](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0078-subsets) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0120-triangle](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -489,6 +490,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0078-subsets) |
 | [0187-repeated-dna-sequences](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0187-repeated-dna-sequences) |
 | [0397-integer-replacement](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0397-integer-replacement) |
 | [1386-cinema-seat-allocation](https://github.com/Ronakp088/Leetcode_DSA/tree/master/1386-cinema-seat-allocation) |
@@ -765,6 +767,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0078-subsets) |
 | [0126-word-ladder-ii](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0126-word-ladder-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0301-remove-invalid-parentheses) |
 | [0494-target-sum](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0494-target-sum) |
