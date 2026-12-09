@@ -73,6 +73,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2256-minimum-average-difference](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2747-count-zero-request-servers](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2747-count-zero-request-servers) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -332,6 +333,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Ronakp088/Leetcode_DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ronakp088/Leetcode_DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2409-count-days-spent-together) |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2531-make-number-of-distinct-characters-equal) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -400,6 +402,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Ronakp088/Leetcode_DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Ronakp088/Leetcode_DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Ronakp088/Leetcode_DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2301-match-substring-after-replacement) |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2531-make-number-of-distinct-characters-equal) |
 | [2747-count-zero-request-servers](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -864,4 +867,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0300-longest-increasing-subsequence) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
