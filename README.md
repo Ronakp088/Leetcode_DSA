@@ -283,6 +283,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [0738-monotone-increasing-digits](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0738-monotone-increasing-digits) |
 | [0836-rectangle-overlap](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0877-stone-game) |
@@ -526,6 +527,7 @@
 | [0078-subsets](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0078-subsets) |
 | [0187-repeated-dna-sequences](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0187-repeated-dna-sequences) |
 | [0397-integer-replacement](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0397-integer-replacement) |
+| [0672-bulb-switcher-ii](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Ronakp088/Leetcode_DSA/tree/master/1386-cinema-seat-allocation) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Ronakp088/Leetcode_DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Ronakp088/Leetcode_DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -573,6 +575,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0733-flood-fill) |
@@ -610,6 +613,7 @@
 | [0542-01-matrix](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/Ronakp088/Leetcode_DSA/tree/master/0733-flood-fill) |
